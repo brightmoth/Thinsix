@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <rect width="1200" height="300" fill="#FFFFFF"/>
+  <g fill="#0B0B0C" font-family="Inter, Arial, Helvetica, sans-serif" font-size="190" font-weight="700" letter-spacing="-8">
+    <text x="95" y="220">Thinsi</text>
+  </g>
+  <g transform="translate(790 25)">
+    <path d="M20 60 L135 240" fill="none" stroke="#0B0B0C" stroke-width="50" stroke-linecap="square"/>
+    <path d="M135 60 L20 240" fill="none" stroke="#0B0B0C" stroke-width="50" stroke-linecap="square"/>
+    <path d="M20 145 L61 145" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="square"/>
+  </g>
+</svg>
