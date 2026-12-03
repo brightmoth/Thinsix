@@ -1,0 +1,5 @@
+Make apps that people will use
+Easy to use and understand
+No unnessasery features
+Data Stays local whenever possible
+UI is modern and clean with clear navigation where relevant
