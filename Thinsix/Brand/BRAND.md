@@ -1,107 +1,151 @@
 # Thinsix Brand Guidelines
 
-> Light in weight, sharp in detail. Thinsix should feel precise, calm, and modern.
+> Light in weight, sharp in detail.
 
 ---
 
 ## 1. Brand Overview
 
-**Thinsix** is the full brand name. It is always written as one word with a capital **T** in running text.
+**Thinsix** is always written as one word, with a capital **T**.
 
-**TSX** is the short form. Use it only where the full name cannot stay clear and readable, such as app icons, favicons, badges, and small interface elements.
+**TSX** is the compact form. Use it only when the full name cannot remain clear and readable, such as favicons, badges, and small interface elements.
 
 ### Brand Personality
 
 | Trait | What it means visually |
 |---|---|
-| Refined | Clean letterforms, no unnecessary decoration |
-| Lightweight | Thin, even strokes and generous spacing |
-| Modern | Crisp edges, contemporary type, subtle depth |
-| Confident | Strong contrast and a single distinctive detail (the cut X) |
+| Precise | Clean geometry, aligned spacing, no decorative clutter |
+| Lightweight | Quiet surfaces, fine structure, generous breathing room |
+| Modern | Crisp typography, intentional color, restrained depth |
+| Confident | Strong contrast and one recognizable detail: the cut X |
 
 ---
 
-## 2. Primary Logo: The Wordmark
+## 2. Core Palette
 
-The primary logo is the word **Thinsix**, set in a modern, clean typeface.
+| Role | Name | Hex | Use |
+|---|---|---|---|
+| Primary dark | Midnight | `#121727` | Headers, logo fields, primary text |
+| Primary accent | Iris | `#6D5DFC` | Calls to action, active states, brand highlights |
+| Supporting accent | Mint | `#63E6BE` | Success, availability, small moments of contrast |
+| Light surface | Porcelain | `#F7F8FC` | Page and card backgrounds |
+| Secondary text | Slate | `#697089` | Supporting copy and inactive labels |
 
-### Style
+Prefer Midnight, Porcelain, and Iris in most compositions. Mint remains a supporting accent, not a full-page color.
 
-- **Colour:** Dark or black lettering (suggested: `#0B0B0C`).
-- **Highlight:** A very light white reflection along the edges of the letters, used only where it improves contrast on the background.
-- **Finish:** Polished but restrained. The wordmark should never look glossy, bevelled, or heavily 3D.
-- **Legibility:** Every letter must stay sharp and readable at small sizes.
+### Accessibility
 
-### Signature Detail: The Cut X
-
-One leg of the **X** has a cut, a small gap or separation that splits the stroke.
-
-- Position: **TBD**
-- Shape (straight, angled, or offset): **TBD**
-- The cut should be clear enough to recognise at a glance, but subtle enough that the **X** still reads as an **X**.
-- Once finalised, the cut becomes the brand's core identifying mark and carries over into the compact logo.
+- Midnight on Porcelain or Mint: preferred.
+- Porcelain on Midnight or Iris: preferred.
+- Avoid Iris text at small sizes on white. Use Midnight or a deeper violet for long copy.
 
 ---
 
-## 3. Logo Versions
+## 3. Primary Logo
 
-### Full Logo
+The primary wordmark is **Thinsix**. The custom **X** is built from two intersecting strokes with a square cut on the first stroke.
 
-The complete **Thinsix** wordmark with the cut **X**. Use it wherever there is enough room: websites, headers, documents, splash screens, and presentations.
+### Cut X
 
-### Compact Logo
+- The cut is horizontal and centered through the rising stroke.
+- It uses the background color so the mark remains clean in both light and dark contexts.
+- The cut is the brand's identifying detail and must not be reduced until it disappears.
 
-A simplified mark for tight spaces. It can be either:
+### Wordmark Style
 
-- the letters **TSX**, or
-- a standalone mark built from the custom cut **X**.
+- Typeface: a modern geometric sans serif.
+- Weight: bold or semibold.
+- Letter spacing: -2% to -4%.
+- Finish: flat, with no bevel, glow, heavy shadow, or outlined 3D treatment.
 
-Use it for app icons, favicons, badges, avatars, and small UI elements.
-
-### Consistency Across Versions
-
-Keep these the same in every version:
-
-- Shape language and corner treatment
-- Stroke weight
-- Letter and element spacing
-- Edge and highlight treatment
+Recommended typefaces: **Inter**, **Manrope**, or **Arial** as a fallback.
 
 ---
 
-## 4. App Icon and Standalone Logo
+## 4. Logo Versions
 
-The app icon and standalone logo should follow a clean, professional style inspired by modern creative-app branding. They should feel at home on a phone or desktop dock, while staying original and not copying another brand's identity.
+### Full Wordmark
 
-**Guidelines**
+Use `thinsix-wordmark.svg` on websites, presentations, splash screens, documents, and wide headers.
 
-- Use a simple, centred mark with plenty of breathing room inside the icon shape.
-- Keep the design flat or near-flat, with only the subtle highlight treatment from the wordmark.
-- Make sure the mark stays recognisable at very small sizes.
+### Compact Mark
+
+Use `thinsix-logo.svg` or `favicon.svg` for app icons, avatars, favicons, notifications, and small UI areas.
+
+The compact mark uses Midnight as the field, Iris and Mint as the two X strokes, and the Midnight cut.
+
+### Color Variants
+
+- **Light context:** Midnight wordmark, Iris X, Mint detail on the cut.
+- **Dark context:** Porcelain wordmark, Iris X, Mint detail.
+- **Compact mark:** Midnight field with Iris and Mint strokes.
+
+Do not recolor individual pieces outside this palette.
 
 ---
 
-## 5. Logo Usage
+## 5. Layout and Clear Space
+
+- Leave clear space around the wordmark equal to at least the height of the letter **T**.
+- For the compact mark, leave clear space equal to 12.5% of the icon width.
+- Keep the original proportions.
+- Scale the complete asset; never stretch or skew it.
+- Switch from the full wordmark to the compact mark at widths below 240 px.
+
+---
+
+## 6. Interface Applications
+
+### Buttons
+
+- Primary: Iris fill with Porcelain text.
+- Success or positive: Mint fill with Midnight text.
+- Secondary: Porcelain fill with Midnight text and a subtle Slate border.
+
+### Surfaces
+
+- Page: Porcelain
+- Cards and panels: white or Porcelain
+- Navigation and footer: Midnight
+- Borders: `#DDE1EC`
+- Muted copy: Slate
+
+### Corners and Depth
+
+- Cards: 16 px minimum radius.
+- Buttons: 10-12 px radius.
+- Modals and sheets: 20-24 px radius.
+- Depth: subtle, cool shadows only. Avoid glossy effects and colored drop shadows.
+
+---
+
+## 7. Voice
+
+Thinsix should sound direct, useful, and calm.
+
+- Prefer short sentences.
+- Use concrete language.
+- Avoid jargon and inflated promises.
+- Lead with what the user can do.
+
+Example: **Keep every budget in view.**  
+Avoid: **Experience an innovative, synergistic financial ecosystem.**
+
+---
+
+## 8. Usage
 
 ### Do
 
-- Place the logo on clear, uncluttered backgrounds.
-- Keep the original proportions at all times.
-- Leave enough clear space around the logo so it stays distinct (suggested minimum: the height of the **T** on every side).
-- Switch to the compact logo at very small sizes.
+- Use supplied vector assets.
+- Place logos on clean, solid backgrounds.
+- Use Mint sparingly for emphasis.
+- Preserve the cut in the X.
 
 ### Don't
 
-- Stretch, squeeze, rotate, or skew the logo.
-- Place it on busy photos or patterned backgrounds.
-- Add heavy shadows, outlines, gradients, or glossy effects.
-- Shrink the full wordmark until the letters blur together.
-
----
-
-## 6. Open Decisions
-
-- [ ] Exact position and shape of the cut on the **X**
-- [ ] Final typeface
-- [ ] Light-background and dark-background colour variants
-- [ ] Final compact mark: **TSX** letters or a standalone **X**
+- Stretch, rotate, skew, or outline the mark.
+- Add gradients, bevels, excessive shadows, or effects.
+- Place the logo over busy photography.
+- Replace the X or its cut with an unrelated symbol.
+- Use low-contrast combinations for text.

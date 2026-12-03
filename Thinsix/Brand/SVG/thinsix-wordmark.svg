@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
-  <rect width="1200" height="300" fill="#FFFFFF"/>
-  <g fill="#0B0B0C" font-family="Inter, Arial, Helvetica, sans-serif" font-size="190" font-weight="700" letter-spacing="-8">
-    <text x="95" y="220">Thinsi</text>
+  <rect width="1200" height="300" rx="24" fill="#F7F8FC"/>
+  <g font-family="Inter, Manrope, Arial, Helvetica, sans-serif" font-size="188" font-weight="750" letter-spacing="-10">
+    <text x="72" y="220" fill="#121727">Thinsi</text>
   </g>
-  <g transform="translate(790 25)">
-    <path d="M20 60 L135 240" fill="none" stroke="#0B0B0C" stroke-width="50" stroke-linecap="square"/>
-    <path d="M135 60 L20 240" fill="none" stroke="#0B0B0C" stroke-width="50" stroke-linecap="square"/>
-    <path d="M20 145 L61 145" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="square"/>
+  <g fill="none" stroke-linecap="square">
+    <path d="M746 62 L1038 238" stroke="#6D5DFC" stroke-width="46"/>
+    <path d="M1038 62 L746 238" stroke="#63E6BE" stroke-width="46"/>
   </g>
+  <path d="M746 150 L822 150" stroke="#F7F8FC" stroke-width="14" stroke-linecap="square"/>
 </svg>

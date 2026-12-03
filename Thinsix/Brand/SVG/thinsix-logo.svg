@@ -1,11 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
-  <rect width="1024" height="1024" rx="220" fill="#0B0B0C"/>
-  <g fill="#FFFFFF" font-family="Inter, Arial, Helvetica, sans-serif" font-size="330" font-weight="750" letter-spacing="-18">
-    <text x="128" y="600">TS</text>
+  <rect width="1024" height="1024" rx="220" fill="#121727"/>
+  <circle cx="512" cy="512" r="330" fill="none" stroke="#6D5DFC" stroke-width="12" opacity=".12"/>
+  <g fill="none" stroke-linecap="square">
+    <path d="M280 260 L744 764" stroke="#6D5DFC" stroke-width="150"/>
+    <path d="M744 260 L280 764" stroke="#63E6BE" stroke-width="150"/>
   </g>
-  <g transform="translate(610 245)">
-    <path d="M20 70 L240 470" fill="none" stroke="#FFFFFF" stroke-width="82" stroke-linecap="square"/>
-    <path d="M240 70 L20 470" fill="none" stroke="#FFFFFF" stroke-width="82" stroke-linecap="square"/>
-    <path d="M20 272 L92 272" fill="none" stroke="#0B0B0C" stroke-width="22" stroke-linecap="square"/>
-  </g>
+  <path d="M280 512 L384 512" stroke="#121727" stroke-width="38" stroke-linecap="square"/>
+  <circle cx="650" cy="600" r="18" fill="#F7F8FC"/>
 </svg>
